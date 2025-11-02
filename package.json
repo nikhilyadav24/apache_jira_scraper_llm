@@ -1,0 +1,17 @@
+{
+  "name": "jira-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Apache JIRA scraper and transformer for LLM dataset",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "axios-retry": "^4.2.0",
+    "jsonlines": "^0.1.1",
+    "pino": "^9.0.0",
+    "pino-pretty": "^13.1.2"
+  }
+}
